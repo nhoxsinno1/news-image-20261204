@@ -335,46 +335,46 @@ class Typesetter {
 // ------------------------------------------------------------------ content
 const LEAD = {
   kicker: 'UNITED STATES - ECONOMY',
-  headline: "America's jobs report lands today",
-  deck: 'The November employment report is due at 8:30 a.m. in Washington, the last big reading before the Fed meets next week. Economists expect about 90,000 jobs; unemployment near 4.1%.',
+  headline: 'U.S. sheds 6,000 jobs in November',
+  deck: 'The economy unexpectedly lost 6,000 jobs in November, the Bureau of Labor Statistics said Friday. Unemployment fell to 4.0% as 178,000 people left the work force.',
 };
 
 const STORIES = [
   {
-    kicker: 'CLIMATE',
+    kicker: 'MIDDLE EAST - ENERGY',
     color: GOLD,
-    headline: 'Strongest El Nino on record, UN warns',
-    body: 'The UN weather agency says this El Nino is the strongest since modern records began in 1950. It should last well into 2027.',
+    headline: 'Iran says three tankers hit mines in Hormuz',
+    body: "Iran's Guards said three tankers hit mines in the Strait of Hormuz. Reuters could not verify it.",
   },
   {
-    kicker: 'UKRAINE - WAR',
+    kicker: 'INDONESIA - UNREST',
     color: SLATE,
-    headline: 'Four killed as Kyiv mall is hit',
-    body: "A Russian strike hit a shopping centre in Kyiv's Obolon district, the third straight day of daytime attacks on the capital.",
+    headline: '62 killed in Papua unrest, police say',
+    body: 'Police said 62 people died in riots across Papua this week, the worst unrest there in years. The toll was announced on Friday in Jayapura.',
+  },
+  {
+    kicker: 'EUROPE - SECURITY',
+    color: TEAL,
+    headline: 'Allies vow tougher action on shadow fleet',
+    body: 'About 40 nations meeting in Paris agreed to step up boardings and sanctions on the tankers Russia uses to dodge oil sanctions.',
+  },
+  {
+    kicker: 'INDIA - ECONOMY',
+    color: RED,
+    headline: 'India hikes rates by half a point',
+    body: "India's central bank raised its key rate to 6%, a surprise half-point move to fight inflation.",
   },
   {
     kicker: 'TECHNOLOGY',
-    color: TEAL,
-    headline: 'DoorDash says hackers used AI in breach',
-    body: 'DoorDash says attackers using AI reached contact details, including names and phone numbers. No card data was exposed.',
-  },
-  {
-    kicker: 'INDIA - POLITICS',
-    color: RED,
-    headline: "India passes women's reservation bills",
-    body: 'Both houses of Parliament passed bills to reserve seats for women in legislatures and redraw electoral boundaries.',
-  },
-  {
-    kicker: 'BUSINESS',
     color: NAVY,
-    headline: '$9.8bn deal for Capital Power',
-    body: "Apollo funds and Canada's CPP Investments agreed to buy Canadian power producer Capital Power for $9.8 billion.",
+    headline: 'TSMC pledges $100bn more for U.S. chips',
+    body: 'TSMC promised $100 billion more for U.S. chip plants as President Trump broke ground on a fifth Phoenix factory.',
   },
 ];
 
 const BRIEFS = [
-  'Trump lights the National Christmas Tree in Washington tonight.',
-  'World chess: Game 8 drawn in Geneva; Sindarov still leads champion Gukesh by two points.',
+  'Chess: Game 9 drawn; Sindarov leads Gukesh 5.5-3.5.',
+  'Jake Johnson wins Minnesota recount by 317 votes.',
 ];
 
 // ------------------------------------------------------------ illustrations
@@ -595,7 +595,7 @@ function build(): Buffer {
   const footY = gridTop + 3 * rowH + 2 * rowGap + 12;
   cv.rect(MX, footY, CW, 2, INK);
   const footLines = ts.wrap(
-    'Friday, 4 December 2026 - Compiled from Reuters, AP, the World Meteorological Organization and the U.S. Bureau of Labor Statistics.',
+    'Friday, 4 December 2026 - Compiled from Reuters, AP, the Reserve Bank of India and the U.S. Bureau of Labor Statistics.',
     CW,
     0.26,
     false,
